@@ -1,0 +1,8 @@
+{
+  "format": "gamja-catalog-keys",
+  "version": 1,
+  "keys": [
+    { "keyId": "e554ad62", "role": "current", "alg": "ed25519", "publicKey": "QTRqRDBOABKV2Wew/wWliZg0mGQ6BRwc2jcJhQF9SyU=" },
+    { "keyId": "3d2971b5", "role": "next", "alg": "ed25519", "publicKey": "M5tqVQOoqJb4AEaUcVutujQnPju0yFQgpopOGlStqM0=" }
+  ]
+}
