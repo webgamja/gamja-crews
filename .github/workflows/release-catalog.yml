@@ -1,0 +1,74 @@
+name: release-catalog
+# 크루 카탈로그 발행: 승인자(catalog-release Environment)가 승인하면 서명본을 만든다.
+# - 서명 작업(sign): 서명 열쇠만 쓰고 저장소 쓰기 권한은 없다.
+# - 올리기 작업(publish): 쓰기 권한만 있고 서명 열쇠는 없다. 올리기 전에 서명·초안·원본 커밋을 다시 검사한다.
+# 승인을 기다리는 동안 main이 바뀌면 올리기가 거절된다 → 최신 main에서 다시 실행해 승인받는다.
+on:
+  workflow_dispatch:
+    inputs:
+      first:
+        description: '첫 발행 (발행본이 아직 없을 때만)'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: release-catalog
+  cancel-in-progress: false
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: catalog-release
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: 초안이 최신인지 검사
+        run: node tools/build-index.js --check
+      - name: 서명
+        run: node tools/sign-catalog.js ${{ inputs.first && '--first' || '' }}
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+          SOURCE_COMMIT: ${{ github.sha }}
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: release
+          path: v2/release/
+          if-no-files-found: ignore
+          retention-days: 1
+
+  publish:
+    needs: sign
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: release
+          path: v2/release/
+      - name: 올리기 전 검사
+        run: |
+          node tools/build-index.js --check
+          if [ -z "$(git status --porcelain -- v2/release)" ]; then echo "바뀐 것 없음"; exit 0; fi
+          node tools/sign-catalog.js --verify-release
+          bad=$(git status --porcelain | grep -v ' v2/release/' || true)
+          if [ -n "$bad" ]; then echo "발행본 말고 바뀐 파일이 있어요:"; echo "$bad"; exit 1; fi
+      - name: 올리기
+        run: |
+          git add v2/release
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git -c user.name=GAMJA -c user.email=help@webgamja.com commit -m "Release catalog seq $(node -p "require('./v2/release/catalog.json').seq")"
+          git push origin HEAD:main
