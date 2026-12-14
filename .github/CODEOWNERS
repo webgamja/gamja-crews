@@ -7,3 +7,5 @@
 /bundles.json @webgamja/maintainers
 /OFFICIAL-PUBLISHERS.json @webgamja/maintainers
 /publishers/ @webgamja/maintainers
+/v2/keys.json @webgamja/maintainers
+/v2/release/ @webgamja/maintainers
