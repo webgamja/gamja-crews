@@ -1,0 +1,24 @@
+{
+  "id": "s-notice",
+  "name": {
+    "ko": "안내문·쿠폰"
+  },
+  "icon": "🎟️",
+  "blurb": {
+    "ko": "휴무 안내, 쿠폰, 포스터"
+  },
+  "examples": {
+    "ko": [
+      "이번 주 휴무 안내문 만들어 줘",
+      "재방문 쿠폰 페이지를 만들어 줘",
+      "문 앞에 붙일 안내 포스터 만들어 줘"
+    ]
+  },
+  "group": "shop",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "가게-안내문쿠폰",
+  "order": 11
+}

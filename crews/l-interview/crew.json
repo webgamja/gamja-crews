@@ -1,0 +1,26 @@
+{
+  "id": "l-interview",
+  "name": {
+    "ko": "면접·자소서 코치"
+  },
+  "icon": "🎤",
+  "blurb": {
+    "ko": "자기소개서 첨삭부터 모의 면접, 답변 다듬기까지"
+  },
+  "examples": {
+    "ko": [
+      "처음 왔어요. 지원하려는 곳과 내 경력을 알려 드릴게요",
+      "자기소개서를 첨삭해 줘 (아래에 붙여 넣을게요)",
+      "모의 면접 해 줘. 질문은 하나씩 해 줘",
+      "1분 자기소개를 같이 만들어 줘"
+    ]
+  },
+  "group": "learn",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "배움-면접자소서",
+  "order": 20,
+  "featured": true
+}

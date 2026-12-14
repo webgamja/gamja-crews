@@ -1,0 +1,24 @@
+{
+  "id": "c-research",
+  "name": {
+    "ko": "조사"
+  },
+  "icon": "🔎",
+  "blurb": {
+    "ko": "경쟁사·시장 자료 모으기"
+  },
+  "examples": {
+    "ko": [
+      "경쟁사 세 곳의 가격과 특징을 표로 정리해 줘",
+      "이 업계의 최근 소식을 요약해 줘",
+      "이 아이템이 괜찮은지 근거와 함께 알려 줘"
+    ]
+  },
+  "group": "company",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "회사-조사",
+  "order": 3
+}

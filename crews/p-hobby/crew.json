@@ -1,0 +1,24 @@
+{
+  "id": "p-hobby",
+  "name": {
+    "ko": "여행·취미"
+  },
+  "icon": "🧳",
+  "blurb": {
+    "ko": "여행 계획, 맛집 후보, 취미 추천"
+  },
+  "examples": {
+    "ko": [
+      "2박 3일 제주 여행 일정을 짜 줘",
+      "이번 주말에 할 만한 활동을 추천해 줘",
+      "새로 시작할 취미 후보를 알려 줘"
+    ]
+  },
+  "group": "personal",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "나-여행취미",
+  "order": 16
+}

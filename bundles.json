@@ -1,0 +1,71 @@
+[
+  {
+    "id": "owner",
+    "icon": "🏪",
+    "name": {
+      "ko": "동네 가게 사장님"
+    },
+    "desc": {
+      "ko": "손님 응대·리뷰 답글·매출 장부·메뉴판"
+    },
+    "crews": [
+      "s-review",
+      "s-sales",
+      "c-cs",
+      "c-marketing",
+      "s-sns",
+      "s-menu",
+      "s-notice",
+      "s-book"
+    ]
+  },
+  {
+    "id": "founder",
+    "icon": "🚀",
+    "name": {
+      "ko": "1인 창업자·프리랜서"
+    },
+    "desc": {
+      "ko": "홈페이지·고객 응대·문서·보고"
+    },
+    "crews": [
+      "d-site",
+      "c-marketing",
+      "c-cs",
+      "c-doc",
+      "c-report",
+      "c-research",
+      "d-webapp"
+    ]
+  },
+  {
+    "id": "maker",
+    "icon": "🧑‍💻",
+    "name": {
+      "ko": "직접 만들어 보고 싶은 사람"
+    },
+    "desc": {
+      "ko": "홈페이지와 웹앱을 개발자처럼"
+    },
+    "crews": [
+      "d-site",
+      "d-webapp"
+    ]
+  },
+  {
+    "id": "jobseeker",
+    "icon": "🎓",
+    "name": {
+      "ko": "취준생·직장인"
+    },
+    "desc": {
+      "ko": "면접·자소서·영어·공부·일정"
+    },
+    "crews": [
+      "l-interview",
+      "l-english",
+      "p-study",
+      "p-plan"
+    ]
+  }
+]

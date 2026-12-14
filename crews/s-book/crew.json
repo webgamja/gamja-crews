@@ -1,0 +1,24 @@
+{
+  "id": "s-book",
+  "name": {
+    "ko": "예약·주문 페이지"
+  },
+  "icon": "📅",
+  "blurb": {
+    "ko": "손님이 예약하고 주문하는 페이지"
+  },
+  "examples": {
+    "ko": [
+      "우리 가게 예약 페이지 만들어 줘",
+      "전화 대신 문자로 주문받는 안내 페이지 만들어 줘",
+      "예약 가능 시간을 표로 보여 주는 페이지로 바꿔 줘"
+    ]
+  },
+  "group": "shop",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "가게-예약주문",
+  "order": 6
+}

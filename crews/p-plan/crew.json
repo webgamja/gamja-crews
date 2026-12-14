@@ -1,0 +1,24 @@
+{
+  "id": "p-plan",
+  "name": {
+    "ko": "일정·할 일"
+  },
+  "icon": "🗓️",
+  "blurb": {
+    "ko": "오늘 할 일, 일정 정리, 습관"
+  },
+  "examples": {
+    "ko": [
+      "오늘 할 일을 우선순위로 정리해 줘",
+      "이번 주 계획표를 만들어 줘",
+      "매일 해야 할 습관 체크 페이지를 만들어 줘"
+    ]
+  },
+  "group": "personal",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "나-일정할일",
+  "order": 12
+}

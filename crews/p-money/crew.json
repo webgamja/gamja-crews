@@ -1,0 +1,24 @@
+{
+  "id": "p-money",
+  "name": {
+    "ko": "가계부·소비 정리"
+  },
+  "icon": "💰",
+  "blurb": {
+    "ko": "지출 정리, 예산, 소비 습관"
+  },
+  "examples": {
+    "ko": [
+      "이번 달 지출을 항목별로 정리해 줘",
+      "예산표를 만들어 줘",
+      "줄일 수 있는 지출이 있는지 봐 줘"
+    ]
+  },
+  "group": "personal",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "나-가계부",
+  "order": 14
+}

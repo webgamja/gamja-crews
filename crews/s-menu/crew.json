@@ -1,0 +1,24 @@
+{
+  "id": "s-menu",
+  "name": {
+    "ko": "메뉴판·가격표"
+  },
+  "icon": "🍽️",
+  "blurb": {
+    "ko": "메뉴판, 가격표, 이벤트 안내"
+  },
+  "examples": {
+    "ko": [
+      "메뉴 이름과 가격을 줄 테니 예쁜 메뉴판 페이지로 만들어 줘",
+      "가격표를 인쇄하기 좋게 만들어 줘",
+      "이번 주 이벤트 안내 페이지를 만들어 줘"
+    ]
+  },
+  "group": "shop",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "가게-메뉴판",
+  "order": 7
+}

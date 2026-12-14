@@ -1,0 +1,24 @@
+{
+  "id": "s-sns",
+  "name": {
+    "ko": "후기·SNS 글"
+  },
+  "icon": "📣",
+  "blurb": {
+    "ko": "후기 답글, 인스타 글, 홍보 문구"
+  },
+  "examples": {
+    "ko": [
+      "오늘 신메뉴를 알리는 인스타 글 써 줘",
+      "손님 후기에 달 답글 써 줘",
+      "가게 소개 문구를 세 가지 스타일로 써 줘"
+    ]
+  },
+  "group": "shop",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "가게-SNS글",
+  "order": 8
+}

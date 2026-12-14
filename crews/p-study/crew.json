@@ -1,0 +1,24 @@
+{
+  "id": "p-study",
+  "name": {
+    "ko": "공부·자료"
+  },
+  "icon": "📚",
+  "blurb": {
+    "ko": "공부 정리, 요약, 퀴즈"
+  },
+  "examples": {
+    "ko": [
+      "이 내용을 쉽게 설명해 줘",
+      "시험 대비 요약 노트를 만들어 줘",
+      "배운 내용으로 퀴즈를 내 줘"
+    ]
+  },
+  "group": "personal",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "나-공부자료",
+  "order": 13
+}

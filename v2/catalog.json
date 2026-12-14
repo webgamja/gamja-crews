@@ -1,0 +1,968 @@
+{
+  "format": "gamja-catalog",
+  "version": 2,
+  "seq": 0,
+  "crews": [
+    {
+      "id": "c-cs",
+      "name": {
+        "ko": "고객 응대"
+      },
+      "blurb": {
+        "ko": "문의 답장 초안, 자주 묻는 질문, 우리 가게 말투"
+      },
+      "icon": "💬",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "처음 설정할게요. 가게 정보부터 물어봐 주세요",
+          "손님이 이런 문의를 보냈어요. 답장 써 줘: (여기에 문의를 붙여 넣으세요)",
+          "화난 손님께 보낼 정중한 사과 답장 써 줘: (여기에 문의를 붙여 넣으세요)",
+          "자주 묻는 질문을 정리해서 저장해 줘",
+          "방금 답장을 내 말투에 맞게 다시 써 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "회사-고객응대",
+      "order": 2,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "6ce50b866f8a1a59e3369f0a306d591fe635d0ca06981564fddd591543c67bdd",
+          "size": 3942
+        }
+      },
+      "legacy": {
+        "hash": "6ce50b866f8a1a59",
+        "old": []
+      }
+    },
+    {
+      "id": "c-doc",
+      "name": {
+        "ko": "문서"
+      },
+      "blurb": {
+        "ko": "제안서, 견적서, 계약서 정리"
+      },
+      "icon": "📄",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "이 내용으로 제안서 초안 써 줘",
+          "견적서 양식을 만들어 줘",
+          "계약서에서 꼭 확인할 조항만 뽑아 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "회사-문서",
+      "order": 1,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "d72770dcc18e66c5e0b1eafbafe77e79f9478b4052992fa7bd45a08807d6c908",
+          "size": 1019
+        }
+      },
+      "legacy": {
+        "hash": "d72770dcc18e66c5",
+        "old": []
+      }
+    },
+    {
+      "id": "c-marketing",
+      "name": {
+        "ko": "마케팅"
+      },
+      "blurb": {
+        "ko": "소식 하나로 인스타·유튜브·쓰레드·네이버 블로그 글을 만들고, 확인하면 올려요"
+      },
+      "icon": "📣",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "처음 왔어요. 우리 서비스를 소개할게요",
+          "이번 소식으로 채널별 홍보 글 만들어 줘 (사진·영상 같이 보낼게요)",
+          "매주 월요일 9시에 이번 주 소식 물어봐 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "회사-마케팅",
+      "order": 5,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "3857836d6316dfdacaa65a547e21790f111447ad2eb46685f7dc05691e875e4e",
+          "size": 2966
+        }
+      },
+      "legacy": {
+        "hash": "3857836d6316dfda",
+        "old": []
+      }
+    },
+    {
+      "id": "c-report",
+      "name": {
+        "ko": "보고"
+      },
+      "blurb": {
+        "ko": "매출·업무 정리와 보고서"
+      },
+      "icon": "📊",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "이번 달 매출 숫자를 정리해서 보고서로 만들어 줘",
+          "주간 업무 보고 양식을 만들어 줘",
+          "이 엑셀 내용을 한눈에 보이게 요약해 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "회사-보고",
+      "order": 4,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "abb960ad7beff03dbf3e72e4840133b197bf2c5a0b82bb5f700fda96574445ac",
+          "size": 966
+        }
+      },
+      "legacy": {
+        "hash": "abb960ad7beff03d",
+        "old": []
+      }
+    },
+    {
+      "id": "c-research",
+      "name": {
+        "ko": "조사"
+      },
+      "blurb": {
+        "ko": "경쟁사·시장 자료 모으기"
+      },
+      "icon": "🔎",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "경쟁사 세 곳의 가격과 특징을 표로 정리해 줘",
+          "이 업계의 최근 소식을 요약해 줘",
+          "이 아이템이 괜찮은지 근거와 함께 알려 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "회사-조사",
+      "order": 3,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "3209d0f8ba324b67d7941eba2f156d1fe3631980839b1ded1b0a925f3ff0060e",
+          "size": 977
+        }
+      },
+      "legacy": {
+        "hash": "3209d0f8ba324b67",
+        "old": []
+      }
+    },
+    {
+      "id": "c-site",
+      "name": {
+        "ko": "홈페이지"
+      },
+      "blurb": {
+        "ko": "소개 페이지, 문의 폼, 서비스 안내"
+      },
+      "icon": "🌐",
+      "group": "company",
+      "examples": {
+        "ko": [
+          "우리 회사 소개 페이지 만들어 줘",
+          "문의하기 폼이 있는 한 장짜리 사이트로 바꿔 줘",
+          "모바일에서 더 보기 좋게 고쳐 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": true,
+      "license": "Apache-2.0",
+      "folder": "회사-홈페이지",
+      "order": 0,
+      "featured": true,
+      "latest": "3.2.0",
+      "versions": {
+        "3.2.0": {
+          "sha256": "fdbd1f7d35af2755b783bfa88dd227597e069c21c3acf7e9d7e547900fff1cca",
+          "size": 4897
+        }
+      },
+      "legacy": {
+        "hash": "fdbd1f7d35af2755",
+        "old": [
+          "8b1c6269717d10be",
+          "6020468a72b89482"
+        ]
+      }
+    },
+    {
+      "id": "d-site",
+      "name": {
+        "ko": "홈페이지 개발"
+      },
+      "blurb": {
+        "ko": "반응형·접근성·SEO까지 챙기는 홈페이지 개발"
+      },
+      "icon": "🌐",
+      "group": "dev",
+      "examples": {
+        "ko": [
+          "새 홈페이지를 만들고 싶어요. 프로젝트 정보부터 정리해 줘",
+          "지금 홈페이지를 점검해 줘 (반응형·접근성·SEO·성능)",
+          "모바일에서 깨지는 부분을 찾아서 고쳐 줘",
+          "영어 페이지를 추가해 줘",
+          "어디에 올리면 되는지 단계별로 알려 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "개발-홈페이지",
+      "order": 17,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "89983ed937ba76646e94733d2540eaac9bf544c0c2a24eae09aff4e5389b3650",
+          "size": 5158
+        }
+      },
+      "legacy": {
+        "hash": "89983ed937ba7664",
+        "old": []
+      }
+    },
+    {
+      "id": "d-webapp",
+      "name": {
+        "ko": "웹앱·PWA 개발"
+      },
+      "blurb": {
+        "ko": "한 파일에서 시작해 홈 화면에 설치되는 앱까지"
+      },
+      "icon": "💻",
+      "group": "dev",
+      "examples": {
+        "ko": [
+          "만들고 싶은 앱이 있어요. 핵심 기능부터 같이 정리해 줘",
+          "할 일 관리 같은 간단한 웹앱을 한 파일로 만들어 줘",
+          "이 앱을 홈 화면에 설치되는 PWA로 바꿔 줘",
+          "오프라인에서도 되게 하고 데이터를 내보내기·가져오기 하게 해 줘",
+          "만든 앱을 테스트하는 순서를 알려 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "개발-웹앱",
+      "order": 18,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "8634c0608451242e8a4e29b206a0f63cee24a99a4ce70a7529c9a423b81ac9b9",
+          "size": 5262
+        }
+      },
+      "legacy": {
+        "hash": "8634c0608451242e",
+        "old": []
+      }
+    },
+    {
+      "id": "f-tarot",
+      "name": {
+        "ko": "타로"
+      },
+      "blurb": {
+        "ko": "고민에 맞는 카드를 뽑아 풀이해요"
+      },
+      "icon": "🃏",
+      "group": "fun",
+      "examples": {
+        "ko": [
+          "오늘의 카드 한 장 뽑아 줘",
+          "처음 왔어요. 나를 소개할게요"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": true,
+      "license": "Apache-2.0",
+      "latest": "1.2.0",
+      "versions": {
+        "1.1.0": {
+          "sha256": "52a3e3fc38b17cf7069133862678092ea49479e533540833bf3505074d6a51a7",
+          "size": 7672
+        },
+        "1.2.0": {
+          "sha256": "ba29699e3ec9f6ef0c7328470e918abe92289d39164fd862ef8c4386f74286a0",
+          "size": 9180
+        }
+      },
+      "legacy": {
+        "hash": "ba29699e3ec9f6ef",
+        "old": [
+          "e1b2de7056e9bf69",
+          "52a3e3fc38b17cf7"
+        ]
+      }
+    },
+    {
+      "id": "l-english",
+      "name": {
+        "ko": "영어 회화·글 교정"
+      },
+      "blurb": {
+        "ko": "말하기 연습과 영어 글 고치기, 틀린 표현 복습까지"
+      },
+      "icon": "🗣️",
+      "group": "learn",
+      "examples": {
+        "ko": [
+          "처음 왔어요. 내 영어 수준과 목표를 알려 드릴게요",
+          "오늘 영어 회화 10분 연습하자 (상황: 카페 주문)",
+          "이 영어 메일을 자연스럽게 고쳐 줘 (아래에 붙여 넣을게요)",
+          "지난번에 틀린 표현 복습 퀴즈 내 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "배움-영어",
+      "order": 19,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "fddcf41d021499ec02820ca5cb5d987e6811e1a91b62b84ea5fe68f7b1425e9c",
+          "size": 3385
+        }
+      },
+      "legacy": {
+        "hash": "fddcf41d021499ec",
+        "old": []
+      }
+    },
+    {
+      "id": "l-interview",
+      "name": {
+        "ko": "면접·자소서 코치"
+      },
+      "blurb": {
+        "ko": "자기소개서 첨삭부터 모의 면접, 답변 다듬기까지"
+      },
+      "icon": "🎤",
+      "group": "learn",
+      "examples": {
+        "ko": [
+          "처음 왔어요. 지원하려는 곳과 내 경력을 알려 드릴게요",
+          "자기소개서를 첨삭해 줘 (아래에 붙여 넣을게요)",
+          "모의 면접 해 줘. 질문은 하나씩 해 줘",
+          "1분 자기소개를 같이 만들어 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "배움-면접자소서",
+      "order": 20,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "88a78843584a3dd74db2da39fe7430f6130d108a6ec40de92d4727e5541da49a",
+          "size": 3462
+        }
+      },
+      "legacy": {
+        "hash": "88a78843584a3dd7",
+        "old": []
+      }
+    },
+    {
+      "id": "p-hobby",
+      "name": {
+        "ko": "여행·취미"
+      },
+      "blurb": {
+        "ko": "여행 계획, 맛집 후보, 취미 추천"
+      },
+      "icon": "🧳",
+      "group": "personal",
+      "examples": {
+        "ko": [
+          "2박 3일 제주 여행 일정을 짜 줘",
+          "이번 주말에 할 만한 활동을 추천해 줘",
+          "새로 시작할 취미 후보를 알려 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "나-여행취미",
+      "order": 16,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "2c8824c7c8738c5132413fbc40092bab5dcbeae7e3665a17b100da084830ca06",
+          "size": 1000
+        }
+      },
+      "legacy": {
+        "hash": "2c8824c7c8738c51",
+        "old": []
+      }
+    },
+    {
+      "id": "p-money",
+      "name": {
+        "ko": "가계부·소비 정리"
+      },
+      "blurb": {
+        "ko": "지출 정리, 예산, 소비 습관"
+      },
+      "icon": "💰",
+      "group": "personal",
+      "examples": {
+        "ko": [
+          "이번 달 지출을 항목별로 정리해 줘",
+          "예산표를 만들어 줘",
+          "줄일 수 있는 지출이 있는지 봐 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "나-가계부",
+      "order": 14,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "04e50fdd23f35bfcfedb187972a755e41968a78c96050efd272997690d135f63",
+          "size": 989
+        }
+      },
+      "legacy": {
+        "hash": "04e50fdd23f35bfc",
+        "old": []
+      }
+    },
+    {
+      "id": "p-plan",
+      "name": {
+        "ko": "일정·할 일"
+      },
+      "blurb": {
+        "ko": "오늘 할 일, 일정 정리, 습관"
+      },
+      "icon": "🗓️",
+      "group": "personal",
+      "examples": {
+        "ko": [
+          "오늘 할 일을 우선순위로 정리해 줘",
+          "이번 주 계획표를 만들어 줘",
+          "매일 해야 할 습관 체크 페이지를 만들어 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "나-일정할일",
+      "order": 12,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "53ceaf7cfad6f8eb5159322d271fc2712d192fa4b89eecea1f3378ae2a72d551",
+          "size": 990
+        }
+      },
+      "legacy": {
+        "hash": "53ceaf7cfad6f8eb",
+        "old": []
+      }
+    },
+    {
+      "id": "p-study",
+      "name": {
+        "ko": "공부·자료"
+      },
+      "blurb": {
+        "ko": "공부 정리, 요약, 퀴즈"
+      },
+      "icon": "📚",
+      "group": "personal",
+      "examples": {
+        "ko": [
+          "이 내용을 쉽게 설명해 줘",
+          "시험 대비 요약 노트를 만들어 줘",
+          "배운 내용으로 퀴즈를 내 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "나-공부자료",
+      "order": 13,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "47b0dc869fe21f79cfbdbb2675743bce0342757b57a29002d8d8bf9dd4ebe2d5",
+          "size": 975
+        }
+      },
+      "legacy": {
+        "hash": "47b0dc869fe21f79",
+        "old": []
+      }
+    },
+    {
+      "id": "p-write",
+      "name": {
+        "ko": "글쓰기·일기"
+      },
+      "blurb": {
+        "ko": "일기, 편지, 글 다듬기"
+      },
+      "icon": "✍️",
+      "group": "personal",
+      "examples": {
+        "ko": [
+          "오늘 있었던 일을 일기로 정리해 줘",
+          "부모님께 드릴 편지를 써 줘",
+          "이 글을 자연스럽게 다듬어 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "나-글쓰기",
+      "order": 15,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "330bbb80ef3cc4aabde2365c71c6b9c8379abd777e61cde5392266ab37f962a6",
+          "size": 989
+        }
+      },
+      "legacy": {
+        "hash": "330bbb80ef3cc4aa",
+        "old": []
+      }
+    },
+    {
+      "id": "s-book",
+      "name": {
+        "ko": "예약·주문 페이지"
+      },
+      "blurb": {
+        "ko": "손님이 예약하고 주문하는 페이지"
+      },
+      "icon": "📅",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "우리 가게 예약 페이지 만들어 줘",
+          "전화 대신 문자로 주문받는 안내 페이지 만들어 줘",
+          "예약 가능 시간을 표로 보여 주는 페이지로 바꿔 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-예약주문",
+      "order": 6,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "4e69930adc7e2551d2435468931d7da0e44255f3ac8229fdcf41bf327baf4641",
+          "size": 1064
+        }
+      },
+      "legacy": {
+        "hash": "4e69930adc7e2551",
+        "old": []
+      }
+    },
+    {
+      "id": "s-menu",
+      "name": {
+        "ko": "메뉴판·가격표"
+      },
+      "blurb": {
+        "ko": "메뉴판, 가격표, 이벤트 안내"
+      },
+      "icon": "🍽️",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "메뉴 이름과 가격을 줄 테니 예쁜 메뉴판 페이지로 만들어 줘",
+          "가격표를 인쇄하기 좋게 만들어 줘",
+          "이번 주 이벤트 안내 페이지를 만들어 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-메뉴판",
+      "order": 7,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "a9efa137a1515ae7203f928ce37ef312dc65779be195cf2b9f99548af4fb2ca5",
+          "size": 1015
+        }
+      },
+      "legacy": {
+        "hash": "a9efa137a1515ae7",
+        "old": []
+      }
+    },
+    {
+      "id": "s-notice",
+      "name": {
+        "ko": "안내문·쿠폰"
+      },
+      "blurb": {
+        "ko": "휴무 안내, 쿠폰, 포스터"
+      },
+      "icon": "🎟️",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "이번 주 휴무 안내문 만들어 줘",
+          "재방문 쿠폰 페이지를 만들어 줘",
+          "문 앞에 붙일 안내 포스터 만들어 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-안내문쿠폰",
+      "order": 11,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "32b3c9d3ec6c249ce861efdc01406b7987ff92e39d75525de0c711b3e2ddcc00",
+          "size": 936
+        }
+      },
+      "legacy": {
+        "hash": "32b3c9d3ec6c249c",
+        "old": []
+      }
+    },
+    {
+      "id": "s-review",
+      "name": {
+        "ko": "리뷰 답글"
+      },
+      "blurb": {
+        "ko": "손님 후기에 사장님 말투로 답글을 써 주고, 나쁜 후기에도 침착하게 대응해요"
+      },
+      "icon": "⭐",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "처음 왔어요. 우리 가게 말투를 알려 드릴게요",
+          "이 후기에 달 답글 써 줘 (후기를 아래에 붙여 넣을게요)",
+          "별점 1점 후기가 달렸어요. 어떻게 답할까요?",
+          "후기 여러 개를 한꺼번에 답글 달 수 있게 정리해 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-리뷰답글",
+      "order": 10,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "cd6cf4d5e7742c51c1ff10db0aa342da8dea4f7b30be9c989a8c81c76d2a1765",
+          "size": 3565
+        }
+      },
+      "legacy": {
+        "hash": "cd6cf4d5e7742c51",
+        "old": []
+      }
+    },
+    {
+      "id": "s-sales",
+      "name": {
+        "ko": "매출·재고 정리"
+      },
+      "blurb": {
+        "ko": "말로 불러 주면 매출·재고 장부가 쌓이고, 주간·월간 정리까지"
+      },
+      "icon": "🧾",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "처음 왔어요. 우리 가게를 소개할게요",
+          "오늘 매출 기록해 줘 (예: 아메리카노 32잔, 라떼 18잔, 케이크 5개)",
+          "이번 주 매출을 요일별로 정리해 줘",
+          "재고가 부족한 것만 알려 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-매출재고",
+      "order": 9,
+      "featured": true,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "83a47be2fd38594ae8f0339c69ca8e694ed2985f37837a8cdbe6fb135ce0be74",
+          "size": 3703
+        }
+      },
+      "legacy": {
+        "hash": "83a47be2fd38594a",
+        "old": []
+      }
+    },
+    {
+      "id": "s-sns",
+      "name": {
+        "ko": "후기·SNS 글"
+      },
+      "blurb": {
+        "ko": "후기 답글, 인스타 글, 홍보 문구"
+      },
+      "icon": "📣",
+      "group": "shop",
+      "examples": {
+        "ko": [
+          "오늘 신메뉴를 알리는 인스타 글 써 줘",
+          "손님 후기에 달 답글 써 줘",
+          "가게 소개 문구를 세 가지 스타일로 써 줘"
+        ]
+      },
+      "author": "GAMJA",
+      "publisher": "gamja",
+      "tier": "official",
+      "tested": false,
+      "license": "Apache-2.0",
+      "folder": "가게-SNS글",
+      "order": 8,
+      "latest": "1.0.0",
+      "versions": {
+        "1.0.0": {
+          "sha256": "baeb1dff6c76fc4d7f60674255fe54de0bc0456076c41a67e4bfb90b83cd36e1",
+          "size": 958
+        }
+      },
+      "legacy": {
+        "hash": "baeb1dff6c76fc4d",
+        "old": []
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "company",
+      "icon": "🏢",
+      "name": {
+        "ko": "회사"
+      },
+      "desc": {
+        "ko": "1인 기업·팀의 홈페이지, 문서, 고객 응대"
+      }
+    },
+    {
+      "id": "shop",
+      "icon": "🏪",
+      "name": {
+        "ko": "가게"
+      },
+      "desc": {
+        "ko": "예약·주문, 메뉴판, 후기와 SNS, 매출 정리"
+      }
+    },
+    {
+      "id": "personal",
+      "icon": "🙋",
+      "name": {
+        "ko": "개인"
+      },
+      "desc": {
+        "ko": "일정, 공부, 가계부, 글쓰기, 취미"
+      }
+    },
+    {
+      "id": "dev",
+      "icon": "💻",
+      "name": {
+        "ko": "만들기·개발"
+      },
+      "desc": {
+        "ko": "홈페이지, 웹앱 같은 것을 개발자처럼 깊게 만들어요"
+      }
+    },
+    {
+      "id": "learn",
+      "icon": "🎓",
+      "name": {
+        "ko": "배움·준비"
+      },
+      "desc": {
+        "ko": "영어 연습, 자기소개서·면접 준비를 코치처럼 깊게 도와요"
+      }
+    },
+    {
+      "id": "fun",
+      "icon": "🎲",
+      "name": {
+        "ko": "재미"
+      },
+      "desc": {
+        "ko": "타로처럼 가볍게 즐기는 크루"
+      }
+    }
+  ],
+  "bundles": [
+    {
+      "id": "owner",
+      "icon": "🏪",
+      "name": {
+        "ko": "동네 가게 사장님"
+      },
+      "desc": {
+        "ko": "손님 응대·리뷰 답글·매출 장부·메뉴판"
+      },
+      "crews": [
+        "s-review",
+        "s-sales",
+        "c-cs",
+        "c-marketing",
+        "s-sns",
+        "s-menu",
+        "s-notice",
+        "s-book"
+      ]
+    },
+    {
+      "id": "founder",
+      "icon": "🚀",
+      "name": {
+        "ko": "1인 창업자·프리랜서"
+      },
+      "desc": {
+        "ko": "홈페이지·고객 응대·문서·보고"
+      },
+      "crews": [
+        "d-site",
+        "c-marketing",
+        "c-cs",
+        "c-doc",
+        "c-report",
+        "c-research",
+        "d-webapp"
+      ]
+    },
+    {
+      "id": "maker",
+      "icon": "🧑‍💻",
+      "name": {
+        "ko": "직접 만들어 보고 싶은 사람"
+      },
+      "desc": {
+        "ko": "홈페이지와 웹앱을 개발자처럼"
+      },
+      "crews": [
+        "d-site",
+        "d-webapp"
+      ]
+    },
+    {
+      "id": "jobseeker",
+      "icon": "🎓",
+      "name": {
+        "ko": "취준생·직장인"
+      },
+      "desc": {
+        "ko": "면접·자소서·영어·공부·일정"
+      },
+      "crews": [
+        "l-interview",
+        "l-english",
+        "p-study",
+        "p-plan"
+      ]
+    }
+  ],
+  "publishers": [
+    {
+      "handle": "gamja",
+      "name": {
+        "ko": "감자",
+        "en": "GAMJA"
+      },
+      "github": "webgamja",
+      "official": true
+    }
+  ],
+  "revoked": []
+}

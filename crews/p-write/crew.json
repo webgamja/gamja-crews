@@ -1,0 +1,24 @@
+{
+  "id": "p-write",
+  "name": {
+    "ko": "글쓰기·일기"
+  },
+  "icon": "✍️",
+  "blurb": {
+    "ko": "일기, 편지, 글 다듬기"
+  },
+  "examples": {
+    "ko": [
+      "오늘 있었던 일을 일기로 정리해 줘",
+      "부모님께 드릴 편지를 써 줘",
+      "이 글을 자연스럽게 다듬어 줘"
+    ]
+  },
+  "group": "personal",
+  "author": "GAMJA",
+  "publisher": "gamja",
+  "license": "Apache-2.0",
+  "latest": "1.0.0",
+  "folder": "나-글쓰기",
+  "order": 15
+}

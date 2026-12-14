@@ -2,3 +2,8 @@
 /OFFICIAL.json @webgamja/maintainers
 /.github/ @webgamja/maintainers
 /tools/ @webgamja/maintainers
+/REVOKED.json @webgamja/maintainers
+/categories.json @webgamja/maintainers
+/bundles.json @webgamja/maintainers
+/OFFICIAL-PUBLISHERS.json @webgamja/maintainers
+/publishers/ @webgamja/maintainers
